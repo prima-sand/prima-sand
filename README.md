@@ -17,7 +17,7 @@ Graphic Design · Book Cover Design · Print & Layout Design · Typography · Ve
 
 - 🌐 Portfolio: [prima-sand.github.io](https://prima-sand.github.io/)
 - 💼 LinkedIn: [linkedin.com/in/primadana](https://www.linkedin.com/in/primadana/)
-- 🎨 Fiverr: [fiverr.com/primadan2](https://www.fiverr.com/primadan2)
+- 🎨 Fiverr: [fiverr.com/primadana6](https://www.fiverr.com/primadana6)
 - 📺 YouTube: [The Decisive Hour](https://www.youtube.com/@thedecisivehourtv)
 - 🛒 Gumroad: [primadance3.gumroad.com](https://primadance3.gumroad.com)
 
